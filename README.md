@@ -29,9 +29,10 @@ I'm a full stack developer who likes websites that **feel calm to use** and are 
 <div align="center">
 
 <table>
-<tr><td align="center"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,materialui" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Material UI" /></td></tr>
+<tr><td align="center"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,materialui" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Material UI" />&nbsp;&nbsp;<img src="assets/shadcn.svg" alt="shadcn/ui" title="shadcn/ui" height="48" />&nbsp;&nbsp;<img src="assets/framer.svg" alt="Framer Motion" title="Framer Motion" height="48" /></td></tr>
 <tr><td align="center"><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" />&nbsp;&nbsp;<img src="assets/rest-api.svg" alt="REST APIs" title="REST APIs" height="48" /></td></tr>
 <tr><td align="center"><b>Database</b></td><td><img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma" alt="MongoDB, PostgreSQL, Prisma" /></td></tr>
+<tr><td align="center"><b>Deploy</b></td><td><img src="https://skillicons.dev/icons?i=cloudflare,vercel,netlify" alt="Cloudflare, Vercel, Netlify" /></td></tr>
 <tr><td align="center"><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git" alt="Git" /></td></tr>
 </table>
 

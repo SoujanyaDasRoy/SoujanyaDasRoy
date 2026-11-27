@@ -28,7 +28,7 @@ I'm a full stack developer who likes websites that **feel calm to use** and are 
 
 <table>
 <tr><td align="center"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,materialui" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Material UI" /></td></tr>
-<tr><td align="center"><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" /> &nbsp; plus REST APIs</td></tr>
+<tr><td align="center"><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" />&nbsp;&nbsp;<img src="assets/rest-api.svg" alt="REST APIs" title="REST APIs" height="48" /></td></tr>
 <tr><td align="center"><b>Database</b></td><td><img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB, PostgreSQL" /></td></tr>
 <tr><td align="center"><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git" alt="Git" /></td></tr>
 </table>

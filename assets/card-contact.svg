@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="360" viewBox="0 0 840 360" role="img" aria-label="Let's build something. I enjoy good problems and good teams. Whether it's a full-time role, a remote team or a freelance project, my inbox is open.">
+  <clipPath id="card"><rect x="1" y="1" width="838" height="358" rx="22"/></clipPath>
+  <rect x="1" y="1" width="838" height="358" rx="22" fill="#161A23"/>
+  <g clip-path="url(#card)">
+    <rect x="-60" y="262" width="150" height="150" rx="28" fill="#8CF53B" transform="rotate(18 15 337)"/>
+    <rect x="752" y="-64" width="150" height="150" rx="28" fill="#FF8A5B" transform="rotate(18 827 11)"/>
+    <circle cx="792" cy="318" r="22" fill="#8FAAFF"/>
+  </g>
+  <rect x="1" y="1" width="838" height="358" rx="22" fill="none" stroke="#2E3547" stroke-width="1.5"/>
+
+  <rect x="342" y="36" width="156" height="34" rx="17" fill="#242938" stroke="#3A4154"/>
+  <circle cx="366" cy="53" r="5" fill="#8CF53B">
+    <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="380" y="58" textLength="98" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F4F2EC">INBOX IS OPEN</text>
+
+  <g text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="420" y="134" font-size="48" font-weight="800" fill="#FFFFFF">Let's build <tspan fill="#FF8A5B">something.</tspan></text>
+    <text x="420" y="184" font-size="21" fill="#F4F2EC">I enjoy good problems and good teams.</text>
+    <text x="420" y="217" font-size="19" fill="#AEB4C2">A full-time role, a remote team or a freelance project: say hello.</text>
+    <g font-size="16" font-weight="700" fill="#F4F2EC">
+      <rect x="199" y="266" width="138" height="42" rx="21" fill="#242938" stroke="#FF8A5B" stroke-width="1.5"/>
+      <text x="268" y="293">Full-time</text>
+      <rect x="351" y="266" width="138" height="42" rx="21" fill="#242938" stroke="#8CF53B" stroke-width="1.5"/>
+      <text x="420" y="293">Remote</text>
+      <rect x="503" y="266" width="138" height="42" rx="21" fill="#242938" stroke="#8FAAFF" stroke-width="1.5"/>
+      <text x="572" y="293">Freelance</text>
+    </g>
+  </g>
+</svg>

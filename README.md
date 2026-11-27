@@ -61,12 +61,8 @@ I'm a full stack developer who likes websites that **feel calm to use** and are 
 
 <div align="center">
 
-## 🤝 Let's build something
-
-I enjoy good problems and good teams.<br />
-Whether it's a full-time role, a remote team or a freelance project, my inbox is open.
-
-<a href="mailto:soujanyadasroy@gmail.com"><img src="assets/btn-hello.svg" alt="Say hello" height="48" /></a>
+<a href="mailto:soujanyadasroy@gmail.com"><img src="assets/card-contact.svg" alt="Let's build something. I enjoy good problems and good teams. A full-time role, a remote team or a freelance project: say hello." width="100%" /></a>
+<p><a href="mailto:soujanyadasroy@gmail.com"><img src="assets/btn-hello.svg" alt="Say hello" height="48" /></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/soujanyadasroy"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="48" /></a></p>
 
 </div>
 

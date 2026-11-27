@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="44" viewBox="0 0 156 44" role="img" aria-label="Portfolio">
+  <rect width="156" height="44" rx="22" fill="#FF8A5B"/>
+  <g fill="none" stroke="#111110" stroke-width="1.8">
+    <circle cx="32" cy="22" r="9"/>
+    <ellipse cx="32" cy="22" rx="4" ry="9"/>
+    <path d="M23 22h18"/>
+  </g>
+  <text x="51" y="27" textLength="82" lengthAdjust="spacingAndGlyphs" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111110">My Portfolio</text>
+</svg>

@@ -4,9 +4,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF8A5B&center=true&vCenter=true&width=620&height=45&lines=Hi+there+%F0%9F%91%8B+I'm+Soujanya;I+build+fast%2C+clean+websites;From+pixels+to+databases" alt="Hi there, I'm Soujanya. I build fast, clean websites, from pixels to databases." />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111110?style=for-the-badge&logo=vercel&logoColor=white)](https://soujanyadasroy-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/soujanyadasroy)
-[![Email](https://img.shields.io/badge/Email-FF8A5B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soujanyadasroy@gmail.com)
+<p>
+<a href="https://soujanyadasroy-portfolio.vercel.app"><img src="assets/btn-portfolio.svg" alt="My Portfolio" height="44" /></a>&nbsp;&nbsp;
+<a href="https://linkedin.com/in/soujanyadasroy"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44" /></a>&nbsp;&nbsp;
+<a href="mailto:soujanyadasroy@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="44" /></a>
+</p>
 
 </div>
 
@@ -39,41 +41,21 @@ I'm a full stack developer who likes websites that **feel calm to use** and are 
 
 ## 🚀 Featured projects
 
-<table>
-<tr>
-<td width="55%">
-<a href="https://void-lime-two.vercel.app/"><img src="assets/void.jpg" alt="VOID storefront homepage" width="100%" /></a>
-</td>
-<td width="45%">
-<h3>🛍️ VOID</h3>
-<p>A minimal clothing store with collection filtering, product pages and a cart.</p>
-<p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind</code></p>
-<p><a href="https://void-lime-two.vercel.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/SoujanyaDasRoy/VOID">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="55%">
-<a href="https://tracknit.vercel.app/"><img src="assets/tracknit.jpg" alt="Tracknit homepage" width="100%" /></a>
-</td>
-<td width="45%">
-<h3>🎧 Tracknit</h3>
-<p>A subscription platform for royalty-free music and sound effects.</p>
-<p><code>Next.js</code> <code>Framer Motion</code> <code>GSAP</code> <code>Zustand</code></p>
-<p><a href="https://tracknit.vercel.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/SoujanyaDasRoy/Tracknit">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="55%">
-<a href="https://nexaric.vercel.app/"><img src="assets/nexaric.jpg" alt="NeXaric homepage" width="100%" /></a>
-</td>
-<td width="45%">
-<h3>🌌 NeXaric</h3>
-<p>A website for a web design and growth studio.</p>
-<p><code>Next.js</code> <code>Three.js</code> <code>GSAP</code> <code>Tailwind</code></p>
-<p><a href="https://nexaric.vercel.app/"><b>Live demo ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/SoujanyaDasRoy/NeXaric">Code</a></p>
-</td>
-</tr>
-</table>
+<div align="center">
+
+<a href="https://void-lime-two.vercel.app/"><img src="assets/card-void.svg" alt="VOID: A minimal clothing store with collection filtering, product pages and a cart." width="100%" /></a>
+<p><a href="https://void-lime-two.vercel.app/"><img src="assets/btn-live-void.svg" alt="VOID live demo" height="38" /></a>&nbsp;&nbsp;<a href="https://github.com/SoujanyaDasRoy/VOID"><img src="assets/btn-code.svg" alt="VOID source code" height="38" /></a></p>
+<br />
+
+<a href="https://tracknit.vercel.app/"><img src="assets/card-tracknit.svg" alt="Tracknit: A subscription platform for royalty-free music and sound effects." width="100%" /></a>
+<p><a href="https://tracknit.vercel.app/"><img src="assets/btn-live-tracknit.svg" alt="Tracknit live demo" height="38" /></a>&nbsp;&nbsp;<a href="https://github.com/SoujanyaDasRoy/Tracknit"><img src="assets/btn-code.svg" alt="Tracknit source code" height="38" /></a></p>
+<br />
+
+<a href="https://nexaric.vercel.app/"><img src="assets/card-nexaric.svg" alt="NeXaric: A website for a web design and growth studio." width="100%" /></a>
+<p><a href="https://nexaric.vercel.app/"><img src="assets/btn-live-nexaric.svg" alt="NeXaric live demo" height="38" /></a>&nbsp;&nbsp;<a href="https://github.com/SoujanyaDasRoy/NeXaric"><img src="assets/btn-code.svg" alt="NeXaric source code" height="38" /></a></p>
+<br />
+
+</div>
 
 <br />
 
@@ -84,7 +66,7 @@ I'm a full stack developer who likes websites that **feel calm to use** and are 
 I enjoy good problems and good teams.<br />
 Whether it's a full-time role, a remote team or a freelance project, my inbox is open.
 
-[![Say hello](https://img.shields.io/badge/Say_hello_%E2%86%92-FF8A5B?style=for-the-badge)](mailto:soujanyadasroy@gmail.com)
+<a href="mailto:soujanyadasroy@gmail.com"><img src="assets/btn-hello.svg" alt="Say hello" height="48" /></a>
 
 </div>
 
